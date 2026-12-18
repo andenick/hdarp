@@ -1,0 +1,19 @@
+{
+  "description": "Part of the Arcanum suite: hdarp, kbip.",
+  "name": "hdarp",
+  "owner": {
+    "name": "Arcanum suite maintainers"
+  },
+  "plugins": [
+    {
+      "description": "HDARP: hybrid direct agent reading of PDFs into a four-part knowledge base (body text, tables, equations, figures) with chunking, validation, a verbatim OCR layer and cleanup commands.",
+      "name": "hdarp",
+      "source": "./plugins/hdarp"
+    },
+    {
+      "description": "KBIP: method-agnostic knowledge-base integration pipeline that catalogs, tags, ledgers and packages extracted PDF knowledge bases, whatever engine read them.",
+      "name": "kbip",
+      "source": "./plugins/kbip"
+    }
+  ]
+}
