@@ -1,0 +1,53 @@
+# Recorded exemptions (Portable Paths Standard). Each entry is narrow and has a reason, owner and review date.
+
+[[allow]]
+path = "CITATION.cff"
+class = "private-name"
+reason = "Author attribution lines (the owner's real name, allowed in every public repository by the ratified author identity policy)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "LICENSE"
+class = "private-name"
+reason = "Author attribution lines (the owner's real name, allowed in every public repository by the ratified author identity policy)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "hdarp/*.py"
+class = "private-name"
+pattern = "Anders[o]n"
+reason = "Author attribution lines (the owner's real name, allowed in every public repository by the ratified author identity policy)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "pyproject.toml"
+class = "private-name"
+reason = "Author attribution lines (the owner's real name, allowed in every public repository by the ratified author identity policy)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "README.md"
+class = "private-name"
+pattern = "^Author: |Anders[o]n, "
+reason = "Author attribution and citation lines (the owner's real name, allowed by the ratified author identity policy)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "README.md"
+class = "private-name"
+pattern = "^- \\[[a-z-]+-data\\]\\(https://github\\.com/"
+reason = "Related-repositories link to a public repository of the same owner"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "hdarp/ocr_engines.py"
+pattern = "Tesseract-OCR"
+reason = "Documented default Windows install locations of Tesseract, tried only after an os.path.exists check, as a fallback when it is not on PATH"
+owner = "repository-maintainer"
+review_by = 2027-06-30

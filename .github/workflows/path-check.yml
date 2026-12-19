@@ -1,0 +1,21 @@
+# Portable Paths check, caller form. Switched to push / pull_request once the shared checker
+# repository is published; until then a push trigger would fail, so it runs on demand only.
+#
+#   name: path-check
+#   on: [push, pull_request]
+#   jobs:
+#     path-check:
+#       uses: <owner>/<checker-repo>/.github/workflows/path-check.yml@<full-commit-sha>
+#       with:
+#         visibility: public
+#         history: true
+name: path-check
+on: workflow_dispatch
+jobs:
+  path-check:
+    uses: <owner>/<checker-repo>/.github/workflows/path-check.yml@<full-commit-sha>
+    with:
+      visibility: public
+      history: true
+      checker_repository: <owner>/<checker-repo>
+      checker_ref: <full-commit-sha>

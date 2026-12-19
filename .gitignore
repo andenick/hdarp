@@ -29,3 +29,6 @@ Thumbs.db
 # Output
 output/
 *.log
+
+# Local settings
+.env

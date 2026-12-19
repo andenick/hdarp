@@ -245,6 +245,19 @@ See [Third-party components and licences](#third-party-components-and-licences) 
 
 ---
 
+## Setup
+
+Run these from the folder you cloned.
+
+1. Install: `pip install -e .` (add `".[pdf]"`, `".[ocr]"` or `pip install -r requirements.txt` for the optional engines).
+2. Copy `.env.example` to `.env`. Both variables are optional: `DATA_ROOT` (your PDFs, default `./data`) and `OUTPUT_ROOT` (results, default `./outputs`).
+3. Check the setup: `python scripts/check_setup.py` prints `OK` or `MISSING <name>: <how to fix>` for each item.
+4. First run: `python examples/run_example.py`.
+
+Paths are resolved in one place, `paths.py`: command-line value, environment variable, `.env`, then a default inside the repository.
+
+---
+
 ## Quick start
 
 ### Chunk a PDF
